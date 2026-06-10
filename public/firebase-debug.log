@@ -1,0 +1,28 @@
+[debug] [2026-06-09T14:31:56.587Z] ----------------------------------------------------------------------
+[debug] [2026-06-09T14:31:56.590Z] Command:       /usr/local/nvm/versions/node/v24.16.0/bin/node /usr/local/node_packages/node_modules/.bin/firebase login:ci
+[debug] [2026-06-09T14:31:56.590Z] CLI Version:   15.19.0
+[debug] [2026-06-09T14:31:56.591Z] Platform:      linux
+[debug] [2026-06-09T14:31:56.591Z] Node Version:  v24.16.0
+[debug] [2026-06-09T14:31:56.591Z] Time:          Tue Jun 09 2026 14:31:56 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-06-09T14:31:56.591Z] ----------------------------------------------------------------------
+[debug] 
+[warn] ⚠  Authenticating with a `login:ci` token is deprecated and will be removed in a future major version of `firebase-tools`. Instead, use a service account key with `GOOGLE_APPLICATION_CREDENTIALS`: https://cloud.google.com/docs/authentication/getting-started 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://accounts.google.com/o/oauth2/auth?client_id=563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com&scope=email%20openid%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloudplatformprojects.readonly%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Ffirebase%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform&response_type=code&state=957579281&redirect_uri=http%3A%2F%2Flocalhost%3A9005
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-06-09T14:37:16.266Z] ----------------------------------------------------------------------
+[debug] [2026-06-09T14:37:16.268Z] Command:       /usr/local/nvm/versions/node/v24.16.0/bin/node /usr/local/node_packages/node_modules/.bin/firebase login:ci
+[debug] [2026-06-09T14:37:16.269Z] CLI Version:   15.19.0
+[debug] [2026-06-09T14:37:16.269Z] Platform:      linux
+[debug] [2026-06-09T14:37:16.270Z] Node Version:  v24.16.0
+[debug] [2026-06-09T14:37:16.270Z] Time:          Tue Jun 09 2026 14:37:16 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-06-09T14:37:16.270Z] ----------------------------------------------------------------------
+[debug] 
+[warn] ⚠  Authenticating with a `login:ci` token is deprecated and will be removed in a future major version of `firebase-tools`. Instead, use a service account key with `GOOGLE_APPLICATION_CREDENTIALS`: https://cloud.google.com/docs/authentication/getting-started 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://accounts.google.com/o/oauth2/auth?client_id=563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com&scope=email%20openid%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloudplatformprojects.readonly%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Ffirebase%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform&response_type=code&state=233273246&redirect_uri=http%3A%2F%2Flocalhost%3A9005
+[info] 
+[info] Waiting for authentication...
